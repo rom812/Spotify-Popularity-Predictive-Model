@@ -1,0 +1,17 @@
+name: song-popularity-env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - pip
+  - pip:
+      - xgboost
+      - imbalanced-learn
+      - sentence-transformers
+      - gdown
